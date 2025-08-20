@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+
+    <title>Quarterly Earnings Report - Q3 2025</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reveal.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/theme/league.css" id="theme" />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/highlight/monokai.css" />
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+        <section>
+          <h2>Quarterly Earnings Report</h2>
+          <h3>Q3 2025 | Financial Institution Inc.</h3>
+          <p style="margin-top: 50px">
+            <small>
+              Presented by: Technical Consulting Team <br />
+              <a href="mailto:23f1001448@ds.study.iitm.ac.in">23f1001448@ds.study.iitm.ac.in</a>
+            </small>
+          </p>
+          <aside class="notes">
+            Welcome everyone. This presentation will cover our financial performance for the third quarter of 2025.
+          </aside>
+        </section>
+
+        <section data-markdown>
+          <textarea data-template>
+            ## Agenda
+            - Executive Summary
+            - Key Financial Metrics
+            - Performance Analysis
+            - Financial Modeling & Outlook
+            - Q&A
+          </textarea>
+        </section>
+
+        <section>
+          <h2>Executive Summary</h2>
+          <ul>
+            <li class="fragment">✅ **Strong Revenue Growth:** Achieved 15% YoY revenue increase.</li>
+            <li class="fragment">📈 **Market Share Expansion:** Grew market share by 2% in key segments.</li>
+            <li class="fragment">💡 **Positive Outlook:** Projections for Q4 remain strong, driven by new product launches.</li>
+          </ul>
+          <aside class="notes">
+            Let's start with the highlights. First, we've seen remarkable revenue growth. Second, our strategic initiatives have led to significant market share gains. Finally, we are optimistic about the upcoming quarter.
+          </aside>
+        </section>
+
+        <section>
+          <h2>Performance Analysis Script</h2>
+          <p>Python script used to calculate quarterly growth.</p>
+          <pre><code class="python" data-line-numbers="1,5|7-9">
+import pandas as pd
+
+# Load financial data
+q2_data = {'revenue': 120, 'profit': 18}
+q3_data = {'revenue': 138, 'profit': 22}
+
+# Calculate Year-over-Year Growth
+revenue_growth = ((q3_data['revenue'] - q2_data['revenue']) / q2_data['revenue']) * 100
+print(f"Revenue Growth: {revenue_growth:.2f}%")
+          </code></pre>
+          <aside class="notes">
+            Here is a snippet of the Python code our team uses for performance analysis. We use the pandas library for data handling. Lines 7 through 9 show the core calculation for revenue growth, which confirms our 15% figure.
+          </aside>
+        </section>
+
+        <section>
+          <h2>Forecasting: Net Present Value (NPV)</h2>
+          <p>We use the NPV formula to evaluate the profitability of upcoming projects:</p>
+          <p>
+            $$ NPV = \sum_{t=1}^{n} \frac{R_t}{(1+i)^t} $$
+          </p>
+          <p style="font-size: 0.6em">
+            Where: <br />
+            $R_t$ = Net cash flow during period t <br />
+            $i$ = Discount rate <br />
+            $t$ = Number of time periods
+          </p>
+          <aside class="notes">
+            For future investments, we rely on the Net Present Value model. This standard financial formula helps us discount future cash flows to their present-day value, ensuring we make sound investment decisions.
+          </aside>
+        </section>
+
+        <section>
+            <h2>Thank You</h2>
+            <h4>Q&A and Discussion</h4>
+            <p style="margin-top: 50px;">
+                Contact: <a href="mailto:23f1001448@ds.study.iitm.ac.in">23f1001448@ds.study.iitm.ac.in</a>
+            </p>
+        </section>
+
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reveal.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/notes/notes.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/markdown/markdown.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/highlight/highlight.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/math/math.js"></script>
+    <script>
+      // More info about initialization & config:
+      // - https://revealjs.com/config/
+      // - https://revealjs.com/plugins/
+      Reveal.initialize({
+        hash: true,
+        // Add plugins here
+        plugins: [RevealMarkdown, RevealHighlight, RevealNotes, RevealMath.KaTeX],
+      });
+    </script>
+  </body>
+</html>
